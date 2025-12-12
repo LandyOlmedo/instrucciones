@@ -1,0 +1,46 @@
+[
+   {
+      "mano": "Escalera",
+      "puntos": 7
+   },
+   {
+      "mano": "Sextilla",
+      "puntos": 6
+   },
+   {
+      "mano": "Quintilla",
+      "puntos": 5
+   },
+   {
+      "mano": "Poker y Par",
+      "puntos": 5
+   },
+   {
+      "mano": "Poker",
+      "puntos": 4
+   },
+   {
+      "mano": "Dos Tercias",
+      "puntos": 4
+   },
+   {
+      "mano": "Full House",
+      "puntos": 3
+   },
+   {
+      "mano": "Tres Pares",
+      "puntos": 3
+   },
+   {
+      "mano": "Tercia",
+      "puntos": 2
+   },
+   {
+      "mano": "Dos Pares",
+      "puntos": 2
+   },
+   {
+      "mano": "Par",
+      "puntos": 1
+   }
+]
